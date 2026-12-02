@@ -1,0 +1,201 @@
+text,label
+P3 did not notice the small battery icon during the sensor change task,perception_error
+P2 missed the sensor warmup countdown and carried on with the pairing task,perception_error
+P7 misread the red alert banner during the pairing task,perception_error
+P3 ignored the high glucose alert during the dosing task,cognition_error
+P3 did not notice the last-dose timestamp during the dose review task,perception_error
+"during the pairing task, P11 almost thought the sensor warmup was finished but noticed in time and fixed it",close_call
+P1 nearly thought the sensor warmup was finished during the pairing task but caught it and corrected it,close_call
+P9 missed the sensor warmup countdown and carried on with the alert response task,perception_error
+P7 missed the dose-logged confirmation and carried on with the sensor change task,perception_error
+"during the sensor change task, P5 replaced the cap before injecting",cognition_error
+"P1 needed two hands to press the cap onto the pen, although the steps were clear",physical_mismatch
+"during the dosing task, P7 replaced the cap before injecting",cognition_error
+"during the pairing task, P2 overlooked the red alert banner",perception_error
+"during the sensor change task, P9 followed every step correctly",correct_use
+P6 completed the sensor change task with no errors,correct_use
+"P5 nearly confused the two pens, then was stopped by the moderator before it took effect",close_call
+P12 nearly ignored the high glucose alert during the alert response task but stopped and went back,close_call
+"P2 could not reach the snooze button one-handed, although the steps were clear",physical_mismatch
+P6 knew the steps but could not press the small pairing button during the pairing task,physical_mismatch
+P6 carried out the pairing task correctly and without help,correct_use
+P7 carried out the sensor change task correctly and without help,correct_use
+"P10 could not peel the sensor adhesive backing, although the steps were clear",physical_mismatch
+"during the sensor change task, P7 overlooked the pairing status light",perception_error
+P5 completed the sensor change task correctly and without help,correct_use
+"P3 nearly confused the two pens, then noticed in time and fixed it",close_call
+"during the alert response task, P4 lacked the grip to hold the applicator steady",physical_mismatch
+P7 knew the steps but could not twist the cap onto the pen during the pairing task,physical_mismatch
+P7 completed the dose review task with no errors,correct_use
+"during the dosing task, P11 ignored the high glucose alert",cognition_error
+"P12 nearly assumed the cap had logged the dose, then noticed in time and fixed it",close_call
+"P12 nearly dosed a second time, then noticed in time and fixed it",close_call
+P2 knew the steps but could not twist the cap onto the pen during the pairing task,physical_mismatch
+P10 carried out the dose review task correctly and without help,correct_use
+"during the dose review task, P8 almost dosed a second time but was stopped by the moderator before it took effect",close_call
+"during the pairing task, P2 almost thought the sensor warmup was finished but was stopped by the moderator before it took effect",close_call
+P1 missed the small battery icon and carried on with the sensor change task,perception_error
+P5 confused the two pens and did not realize until the moderator asked,cognition_error
+"during the dose review task, P5 lacked the grip to hold the applicator steady",physical_mismatch
+P7 completed the pairing task with no errors,correct_use
+P10 knew the steps but needed two hands to press the cap onto the pen during the sensor change task,physical_mismatch
+"during the pairing task, P12 overlooked the pairing status light",perception_error
+"during the dosing task, P7 could not twist the cap onto the pen",physical_mismatch
+P6 completed the dose review task as intended,correct_use
+"during the dosing task, P3 followed every step correctly",correct_use
+P12 missed the last-dose timestamp and carried on with the alert response task,perception_error
+"during the dose review task, P6 lacked the grip to hold the applicator steady",physical_mismatch
+P12 completed the pairing task as intended,correct_use
+"during the alert response task, P9 almost ignored the high glucose alert but stopped and went back",close_call
+"during the dosing task, P8 needed two hands to press the cap onto the pen",physical_mismatch
+P12 completed the pairing task with no errors,correct_use
+P1 misread the pairing status light during the dosing task,perception_error
+"during the dosing task, P1 followed every step correctly",correct_use
+"during the dose review task, P12 overlooked the glucose trend arrow",perception_error
+P7 misread the glucose trend arrow during the alert response task,perception_error
+P1 missed the pairing status light and carried on with the dose review task,perception_error
+P6 replaced the cap before injecting and did not realize until the moderator asked,cognition_error
+"during the alert response task, P7 lacked the grip to hold the applicator steady",physical_mismatch
+P2 completed the pairing task as intended,correct_use
+"during the alert response task, P12 overlooked the sensor warmup countdown",perception_error
+"during the dose review task, P11 almost dosed a second time but was stopped by the moderator before it took effect",close_call
+"during the pairing task, P11 overlooked the small battery icon",perception_error
+P2 nearly dosed a second time during the alert response task but caught it and corrected it,close_call
+P8 nearly assumed the cap had logged the dose during the dose review task but noticed in time and fixed it,close_call
+P8 completed the dose review task with no errors,correct_use
+P11 knew the steps but could not twist the cap onto the pen during the pairing task,physical_mismatch
+P7 completed the dosing task with no errors,correct_use
+P9 nearly pressed the wrong menu item during the pairing task but was stopped by the moderator before it took effect,close_call
+"during the dose review task, P9 overlooked the low-battery warning",perception_error
+P4 pressed the wrong menu item and did not realize until the moderator asked,cognition_error
+"during the dosing task, P10 almost dosed a second time but noticed in time and fixed it",close_call
+P5 did not notice the glucose trend arrow during the pairing task,perception_error
+P1 dosed a second time and did not realize until the moderator asked,cognition_error
+P8 thought the sensor warmup was finished during the sensor change task,cognition_error
+P2 nearly pressed the wrong menu item during the sensor change task but stopped and went back,close_call
+"P10 lacked the grip to hold the applicator steady, although the steps were clear",physical_mismatch
+P10 missed the sensor warmup countdown and carried on with the pairing task,perception_error
+"P10 nearly thought the sensor warmup was finished, then was stopped by the moderator before it took effect",close_call
+P5 finished the alert response task correctly and without help,correct_use
+P10 replaced the cap before injecting during the dose review task,cognition_error
+P7 confused the two pens and did not realize until the moderator asked,cognition_error
+"during the sensor change task, P11 replaced the cap before injecting",cognition_error
+P2 completed the pairing task correctly and without help,correct_use
+P8 misread the glucose trend arrow during the sensor change task,perception_error
+"during the pairing task, P8 confused the two pens",cognition_error
+P5 nearly replaced the cap before injecting during the alert response task but was stopped by the moderator before it took effect,close_call
+"P1 nearly dosed a second time, then caught it and corrected it",close_call
+"P2 nearly replaced the cap before injecting, then was stopped by the moderator before it took effect",close_call
+P8 completed the sensor change task as intended,correct_use
+P2 knew the steps but could not peel the sensor adhesive backing during the dosing task,physical_mismatch
+"during the alert response task, P6 needed two hands to press the cap onto the pen",physical_mismatch
+P12 replaced the cap before injecting and did not realize until the moderator asked,cognition_error
+P4 did not notice the low-battery warning during the pairing task,perception_error
+P4 completed the dose review task correctly and without help,correct_use
+"P7 nearly confused the two pens, then caught it and corrected it",close_call
+P8 did not notice the low-battery warning during the dose review task,perception_error
+"P7 could not peel the sensor adhesive backing, although the steps were clear",physical_mismatch
+"P3 nearly assumed the cap had logged the dose, then was stopped by the moderator before it took effect",close_call
+P8 did not notice the last-dose timestamp during the sensor change task,perception_error
+"P12 could not twist the cap onto the pen, although the steps were clear",physical_mismatch
+P8 skipped priming the pen during the alert response task,cognition_error
+P4 completed the dosing task with no errors,correct_use
+P5 completed the dose review task correctly and without help,correct_use
+"during the dosing task, P12 almost confused the two pens but noticed in time and fixed it",close_call
+"during the pairing task, P10 needed two hands to press the cap onto the pen",physical_mismatch
+P12 pressed the wrong menu item and did not realize until the moderator asked,cognition_error
+P11 missed the dose-logged confirmation and carried on with the dosing task,perception_error
+P3 nearly ignored the high glucose alert during the pairing task but was stopped by the moderator before it took effect,close_call
+"during the pairing task, P9 almost assumed the cap had logged the dose but stopped and went back",close_call
+P6 completed the alert response task correctly and without help,correct_use
+"during the sensor change task, P6 replaced the cap before injecting",cognition_error
+P9 assumed the cap had logged the dose during the sensor change task,cognition_error
+P12 pressed the wrong menu item during the pairing task,cognition_error
+P4 did not notice the sensor warmup countdown during the dose review task,perception_error
+P10 completed the dosing task as intended,correct_use
+"P6 could not reach the snooze button one-handed, although the steps were clear",physical_mismatch
+P5 nearly thought the sensor warmup was finished during the sensor change task but stopped and went back,close_call
+P4 completed the pairing task as intended,correct_use
+P8 nearly dosed a second time during the alert response task but noticed in time and fixed it,close_call
+P8 replaced the cap before injecting during the dose review task,cognition_error
+P4 completed the alert response task as intended,correct_use
+P1 assumed the cap had logged the dose and did not realize until the moderator asked,cognition_error
+P10 knew the steps but could not press the small pairing button during the sensor change task,physical_mismatch
+"during the alert response task, P6 overlooked the last-dose timestamp",perception_error
+"during the dose review task, P7 almost thought the sensor warmup was finished but caught it and corrected it",close_call
+P7 replaced the cap before injecting during the alert response task,cognition_error
+"P3 could not reach the snooze button one-handed, although the steps were clear",physical_mismatch
+P10 knew the steps but lacked the grip to hold the applicator steady during the dosing task,physical_mismatch
+"during the dose review task, P1 almost thought the sensor warmup was finished but caught it and corrected it",close_call
+"during the dose review task, P7 followed every step correctly",correct_use
+P1 nearly ignored the high glucose alert during the alert response task but caught it and corrected it,close_call
+"P5 nearly dosed a second time, then caught it and corrected it",close_call
+P9 thought the sensor warmup was finished and did not realize until the moderator asked,cognition_error
+"P11 could not peel the sensor adhesive backing, although the steps were clear",physical_mismatch
+"during the alert response task, P5 almost confused the two pens but noticed in time and fixed it",close_call
+"during the alert response task, P4 pressed the wrong menu item",cognition_error
+"during the alert response task, P6 overlooked the dose-logged confirmation",perception_error
+P3 confused the two pens during the alert response task,cognition_error
+P1 nearly dosed a second time during the dosing task but noticed in time and fixed it,close_call
+"during the sensor change task, P4 followed every step correctly",correct_use
+"during the dosing task, P11 could not reach the snooze button one-handed",physical_mismatch
+P5 did not notice the last-dose timestamp during the alert response task,perception_error
+P10 knew the steps but could not peel the sensor adhesive backing during the pairing task,physical_mismatch
+"during the alert response task, P8 followed every step correctly",correct_use
+P8 did not notice the sensor warmup countdown during the sensor change task,perception_error
+P6 nearly assumed the cap had logged the dose during the dosing task but noticed in time and fixed it,close_call
+"P8 nearly pressed the wrong menu item, then caught it and corrected it",close_call
+P4 missed the last-dose timestamp and carried on with the dose review task,perception_error
+P4 completed the sensor change task as intended,correct_use
+"during the dosing task, P5 followed every step correctly",correct_use
+P12 carried out the pairing task correctly and without help,correct_use
+P9 dosed a second time during the dosing task,cognition_error
+P6 knew the steps but lacked the grip to hold the applicator steady during the alert response task,physical_mismatch
+"during the sensor change task, P1 pressed the wrong menu item",cognition_error
+P3 completed the sensor change task as intended,correct_use
+P12 knew the steps but lacked the grip to hold the applicator steady during the dosing task,physical_mismatch
+P7 missed the low-battery warning and carried on with the alert response task,perception_error
+"P8 needed two hands to press the cap onto the pen, although the steps were clear",physical_mismatch
+P10 completed the pairing task with no errors,correct_use
+P8 misread the dose-logged confirmation during the pairing task,perception_error
+"during the alert response task, P2 followed every step correctly",correct_use
+P8 misread the pairing status light during the alert response task,perception_error
+P7 did not notice the last-dose timestamp during the sensor change task,perception_error
+"during the alert response task, P9 overlooked the glucose trend arrow",perception_error
+P7 knew the steps but lacked the grip to hold the applicator steady during the pairing task,physical_mismatch
+"P2 could not press the small pairing button, although the steps were clear",physical_mismatch
+P12 finished the dosing task correctly and without help,correct_use
+P12 knew the steps but could not press the small pairing button during the sensor change task,physical_mismatch
+P1 finished the dosing task correctly and without help,correct_use
+"P8 could not peel the sensor adhesive backing, although the steps were clear",physical_mismatch
+P8 ignored the high glucose alert during the sensor change task,cognition_error
+"during the dosing task, P11 could not peel the sensor adhesive backing",physical_mismatch
+P5 dosed a second time during the dose review task,cognition_error
+P7 missed the sensor warmup countdown and carried on with the sensor change task,perception_error
+P1 confused the two pens and did not realize until the moderator asked,cognition_error
+P12 replaced the cap before injecting during the sensor change task,cognition_error
+P9 nearly dosed a second time during the alert response task but stopped and went back,close_call
+"P7 could not press the small pairing button, although the steps were clear",physical_mismatch
+"during the dosing task, P4 assumed the cap had logged the dose",cognition_error
+P10 dosed a second time and did not realize until the moderator asked,cognition_error
+P12 skipped priming the pen during the sensor change task,cognition_error
+P7 finished the dosing task correctly and without help,correct_use
+P6 completed the alert response task with no errors,correct_use
+P10 did not notice the glucose trend arrow during the dose review task,perception_error
+P11 dosed a second time during the sensor change task,cognition_error
+P5 skipped priming the pen and did not realize until the moderator asked,cognition_error
+"during the dose review task, P7 skipped priming the pen",cognition_error
+"P3 nearly thought the sensor warmup was finished, then was stopped by the moderator before it took effect",close_call
+"during the sensor change task, P8 could not twist the cap onto the pen",physical_mismatch
+P11 replaced the cap before injecting during the dosing task,cognition_error
+"during the pairing task, P2 assumed the cap had logged the dose",cognition_error
+P1 pressed the wrong menu item and did not realize until the moderator asked,cognition_error
+"during the pairing task, P3 needed two hands to press the cap onto the pen",physical_mismatch
+P9 completed the dose review task with no errors,correct_use
+"during the sensor change task, P2 almost replaced the cap before injecting but noticed in time and fixed it",close_call
+"during the alert response task, P2 lacked the grip to hold the applicator steady",physical_mismatch
+"P6 could not twist the cap onto the pen, although the steps were clear",physical_mismatch
+P9 missed the last-dose timestamp and carried on with the dose review task,perception_error
+P11 did not notice the pairing status light during the pairing task,perception_error
+"during the alert response task, P2 almost thought the sensor warmup was finished but stopped and went back",close_call
+P5 nearly skipped priming the pen during the sensor change task but noticed in time and fixed it,close_call
